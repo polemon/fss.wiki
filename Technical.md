@@ -5,7 +5,7 @@ The labels of the following map, are the values written to the device as interna
 is what the keyboard sends as X keycode. The equivalent `kbd` codes (such as when using `showkey` or `evtest` on a linux console, instead of a terminal emulator in an X session), is the values minus 8.
 
 |        | <kbd>0x-0</kbd> | <kbd>0x-1</kbd> | <kbd>0x-2</kbd> | <kbd>0x-3</kbd> | <kbd>0x-4</kbd> | <kbd>0x-5</kbd> | <kbd>0x-6</kbd> | <kbd>0x-7</kbd> | <kbd>0x-8</kbd> | <kbd>0x-9</kbd> | <kbd>0x-a</kbd> | <kbd>0x-b</kbd> | <kbd>0x-c</kbd> | <kbd>0x-d</kbd> | <kbd>0x-e</kbd> | <kbd>0x-f</kbd> |
-|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|
+|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|
 | <kbd>0x0-</kbd> |   None |   None |   None |   None |     38 |     56 |     54 |     40 |     26 |     41 |     42 |     43 |     31 |     44 |     45 |     46 |
 | <kbd>0x1-</kbd> |     58 |     57 |     32 |     33 |     24 |     27 |     39 |     28 |     30 |     55 |     25 |     53 |     29 |     52 |     10 |     11 |
 | <kbd>0x2-</kbd> |     12 |     13 |     14 |     15 |     16 |     17 |     18 |     19 |     36 |      9 |     22 |     23 |     65 |     20 |     21 |     34 |
