@@ -1,7 +1,7 @@
 # manpage
 [TODO]
 
-# Chips's keymap
+## Key map
 The device maps internal raw key settings to what comes out of the device rather weirdly.
 
 The labels of the following map, are the values written to the device as internal keycode. The cell values
@@ -33,3 +33,21 @@ In a Linux console (text mode), the sent keycode would be 5 (13 - 8 as mentioned
 Note that values `0x31` and `0x32`, both send 51 (which is most often mapped to '|')!
 
 Also note, how there is quite a number of repetitions beyond `0x7f`. The keycode table above, applies as it is to key press event. The table is a bit different, when the switch sends a string.
+[TODO] describe string character table
+
+## Mod key map
+The device supports eight different mod keys in total, which can be sent with a key command when sending an event.
+
+The map for that is a bit pattern. The keycodes in the following table are again X keycodes. The corresponding `kbd` keycodes is the one on the table, minus 8 just as described above.
+
+|   pattern   |   keycode  |
+|------------:|-----------:|
+| `0000 0000` |       None |
+| `0000 0001` |         37 |
+| `0000 0010` |         50 |
+| `0000 0100` |         64 |
+| `0000 1000` |        133 |
+| `0001 0000` |        105 |
+| `0010 0000` |         62 |
+| `0100 0000` |        108 |
+| `1000 0000` |        134 |
