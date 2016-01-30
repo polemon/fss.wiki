@@ -4,7 +4,7 @@ The device maps internal raw key settings to what comes out of the device rather
 The labels of the following map, are the values written to the device as internal keycode. The cell values
 is what the keyboard sends as X keycode. The equivalent `kbd` codes (such as when using `showkey` or `evtest` on a linux console, instead of a terminal emulator in an X session), is the values minus 8.
 
-|        | <kbd>0x-0</kbd> | <kbd>0x-1</kbd> | <kbd>0x-2</kbd> | <kbd>0x-3</kbd> | <kbd style="white-space:nowrap">0x-4</kbd> | <kbd>0x-5</kbd> | <kbd>0x-6</kbd> | <kbd>0x-7</kbd> | <kbd>0x-8</kbd> | <kbd>0x-9</kbd> | <kbd>0x-a</kbd> | <kbd>0x-b</kbd> | <kbd>0x-c</kbd> | <kbd>0x-d</kbd> | <kbd>0x-e</kbd> | <kbd>0x-f</kbd> |
+|        | <kbd>0x-0</kbd> | <kbd>0x-1</kbd> | <kbd>0x-2</kbd> | <kbd>0x-3</kbd> | <kbd style>0x-4</kbd> | <kbd>0x-5</kbd> | <kbd>0x-6</kbd> | <kbd>0x-7</kbd> | <kbd>0x-8</kbd> | <kbd>0x-9</kbd> | <kbd>0x-a</kbd> | <kbd>0x-b</kbd> | <kbd>0x-c</kbd> | <kbd>0x-d</kbd> | <kbd>0x-e</kbd> | <kbd>0x-f</kbd> |
 |-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|-------:|
 | <kbd>0x0-</kbd> |   None |   None |   None |   None |     38 |     56 |     54 |     40 |     26 |     41 |     42 |     43 |     31 |     44 |     45 |     46 |
 | <kbd>0x1-</kbd> |     58 |     57 |     32 |     33 |     24 |     27 |     39 |     28 |     30 |     55 |     25 |     53 |     29 |     52 |     10 |     11 |
@@ -22,6 +22,7 @@ is what the keyboard sends as X keycode. The equivalent `kbd` codes (such as whe
 | <kbd>0xd-</kbd> |    248 |    248 |    248 |    248 |    248 |    248 |    248 |    248 |    119 |    248 |    248 |    248 |    248 |    248 |    248 |    248 |
 | <kbd>0xe-</kbd> |     37 |     50 |     64 |    133 |    105 |     62 |    108 |    134 |    172 |    174 |    173 |    171 |    169 |    123 |    122 |    121 |
 | <kbd>0xf-</kbd> |    158 |    166 |    167 |    136 |    144 |    185 |    186 |    184 |    150 |    160 |    181 |    148 |    248 |    248 |    248 |    248 |
+| ...... | ...... | ...... | ...... | ...... | ...... | ...... | ...... | ...... | ...... | ...... | ...... | ...... | ...... | ...... | ...... | 
 
 *Example:* raw value `0x21` makes the switch send keycode 13 in X, which on a standard US "QWERTY" keyboard, is a '3'.
 In a Linux console (text mode), the sent keycode would be 5 (13 - 8 as mentioned above).
