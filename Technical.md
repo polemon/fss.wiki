@@ -1,6 +1,3 @@
-# manpage
-[TODO]
-
 ## Key map
 The device maps internal raw key settings to what comes out of the device rather weirdly.
 
@@ -63,5 +60,8 @@ the software.
 | `0000 0010` |   button 3 | `BTN_MIDDLE` |
 | `0000 0100` |   button 2 |  `BTN_RIGHT` |
 
+Technically, the mouse wheel sends button events as well. Hoever this is dealt with a little differently here.
 
+The Mouse wheel is considered like a third axis, with a positive and negative deflection. Depending on the deflection, that many
+actual button events are sent.
 
